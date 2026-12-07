@@ -2,7 +2,7 @@
   "name": "simplekv",
   "package": "simplekv",
   "version": "1.0.0",
-  "title": "مكتبة simplekv — مكتبة simplekv للغة APL للغة APL",
+  "title": "مكتبة simplekv للغة APL",
   "description": "مكتبة simplekv للغة APL. كلمات عربية للغة APL تلف حزمة simplekv.",
   "entry": "simplekv_funcs.py",
   "license": "PSF-2.0",
