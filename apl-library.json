@@ -1,0 +1,20 @@
+{
+  "name": "simplekv",
+  "package": "simplekv",
+  "version": "1.0.0",
+  "title": "مكتبة simplekv — مكتبة simplekv للغة APL للغة APL",
+  "description": "مكتبة simplekv للغة APL. كلمات عربية للغة APL تلف حزمة simplekv.",
+  "entry": "simplekv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "simplekv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "simplekv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-simplekv"
+}
